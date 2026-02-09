@@ -1,0 +1,9 @@
+com/example/fruitservice/util/FruitUtils.class
+com/example/fruitservice/controller/FruitController.class
+com/example/fruitservice/FruitApplication.class
+com/example/fruitservice/port/FruitPort.class
+com/example/fruitservice/repository/FruitRepository.class
+com/example/fruitservice/constant/FruitConstants.class
+com/example/fruitservice/adapter/FruitAdapter.class
+com/example/fruitservice/service/FruitService.class
+com/example/fruitservice/model/Fruit.class

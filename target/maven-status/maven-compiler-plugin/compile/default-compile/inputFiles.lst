@@ -1,0 +1,9 @@
+/app/src/main/java/com/example/fruitservice/FruitApplication.java
+/app/src/main/java/com/example/fruitservice/adapter/FruitAdapter.java
+/app/src/main/java/com/example/fruitservice/constant/FruitConstants.java
+/app/src/main/java/com/example/fruitservice/controller/FruitController.java
+/app/src/main/java/com/example/fruitservice/model/Fruit.java
+/app/src/main/java/com/example/fruitservice/port/FruitPort.java
+/app/src/main/java/com/example/fruitservice/repository/FruitRepository.java
+/app/src/main/java/com/example/fruitservice/service/FruitService.java
+/app/src/main/java/com/example/fruitservice/util/FruitUtils.java
